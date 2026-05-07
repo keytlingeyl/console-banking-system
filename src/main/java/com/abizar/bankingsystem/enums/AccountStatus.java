@@ -1,0 +1,7 @@
+package com.abizar.bankingsystem.enums;
+
+public enum AccountStatus {
+    ACTIVE,
+    LOCKED,
+    CLOSED
+}
